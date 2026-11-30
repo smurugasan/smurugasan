@@ -4,7 +4,7 @@ I'm a Computer Science student at the University of Illinois Chicago (Class of 2
 
 ## What I'm Currently Working On
 
-Roblox Horror Maze Game – Developing a horror survival game on Roblox where players must navigate through a maze while being chased by an evil Spider-Man. Players are equipped with weapons and must fight back against the killer while finding their way through the maze and surviving.
+Roblox Horror Game – Developing a horror survival game on Roblox where players must navigate through a maze while being chased by an evil Spider-Man. Players are equipped with weapons and must fight back against the killer while finding their way through the maze and surviving.
 
  ## Technologies and Tools
 
