@@ -1,6 +1,6 @@
 # Hi, I'm Sanjay 
 
-I'm a Computer Science student at the University of Illinois Chicago (Class of 2028) with a passion for software engineering and full-stack development. I previously attended Harper College, where I earned my Associate in Engineering Science degree and developed a strong foundation in programming and problem-solving. I'm interested in building creative applications, exploring new technologies, and developing projects that bring ideas to life.
+I'm a Computer Science student at the University of Illinois Chicago (Class of 2028) with a passion for cybersecurity, but exploring other sub-fields. I previously attended Harper College, where I earned my Associate in Engineering Science degree and developed a strong foundation in programming and problem-solving. I'm interested in building creative applications, exploring new technologies, and developing projects that bring ideas to life.
 
 ## What I'm Currently Working On
 
